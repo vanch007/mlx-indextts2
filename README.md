@@ -557,3 +557,8 @@ privacy infringement, unlawful content, or prohibited high-risk deployment.
 
 - [IndexTTS](https://github.com/index-tts/index-tts) - Original PyTorch implementation
 - [MLX](https://github.com/ml-explore/mlx) - Apple's ML framework
+
+## Author
+
+- **X (Twitter)**: [@vanchYe](https://x.com/vanchYe) — Mac Local AI / Apple Silicon MLX benchmarks & ports
+- **GitHub**: [vanch007](https://github.com/vanch007)
